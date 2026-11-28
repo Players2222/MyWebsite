@@ -7,6 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Fira+Code:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -35,30 +36,27 @@
                 <div class="hero-layout">
                     <div class="hero-image-wrapper">
                         <img src="headshot.jpg" alt="DongYu Weng" class="hero-pfp">
-                        <div class="status-badge">
-                            <span class="status-dot"></span> Open to Summer Research & Internships
-                        </div>
                     </div>
                     <div class="hero-content">
                         <h1>DongYu Weng</h1>
                         <p class="subtitle">Physics & Computer Science @ Carleton College</p>
                         <p class="hero-description">
-                            I like figuring out how things work down to the raw physics and C code. Most of my time is spent oscillating between optics lab benches and low-level software design.
+                            I'm studying physics and computer science at Carleton. Right now I do optics research with Professor Baylor, help run the Makerspace, and work as a physics lab assistant.
                         </p>
                         <div class="hero-tags">
-                            <span class="tag clickable-tag" data-filter-tag="Optics">Optics Outreach</span>
-                            <span class="tag clickable-tag" data-filter-tag="C">Systems Programming</span>
-                            <span class="tag clickable-tag" data-filter-tag="Hardware">Digital Fabrication</span>
+                            <button type="button" class="tag clickable-tag" data-goto="research">Optics Outreach</button>
+                            <button type="button" class="tag clickable-tag" data-goto="projects" data-filter="software">Systems Programming</button>
+                            <button type="button" class="tag clickable-tag" data-goto="projects" data-filter="hardware">Digital Fabrication</button>
                         </div>
                     </div>
                 </div>
             </section>
             
             <section class="bio-section">
-                <h2>How I Work</h2>
+                <h2>About Me</h2>
                 <div class="bio-text reveal">
-                    <p>I learn best by getting my hands dirty. I built a Scheme interpreter in C because I wanted to understand how code actually executes at memory level, and I put together a plastic granulator because I wanted to see how recycling machinery worked step-by-step. It usually means failing a few times before getting it right, which is half the fun.</p>
-                    <p>Right now, I work with Professor Martha-Elizabeth Baylor studying light-sensitive plastics for optofluidic chips. Before this, I designed optics outreach demos for classrooms. If a project involves sitting at a computer and working at a lab bench in the same afternoon, I’m into it.</p>
+                    <p>Most of my projects start because I want to know how something works. I wrote a Scheme interpreter in C to see what actually happens when a program runs, and I built a plastic shredder for 3D-printing waste so it could be recycled.</p>
+                    <p>I've been doing research with Professor Martha-Elizabeth Baylor since last spring. I started out building low-cost optics activities for outreach, and now I'm working on optofluidic chips, measuring the properties of the resins they're made from.</p>
                 </div>
             </section>
         </div>
@@ -85,7 +83,7 @@
 
                 <div class="card reveal">
                     <div class="card-header">
-                        <h3>Hands-On Optics Education Demos</h3>
+                        <h3>Optics Education Research</h3>
                         <span class="date">Jan 2026 – Jun 2026</span>
                     </div>
                     <p class="role">Research Assistant | Carleton College | Prof. Martha-Elizabeth Baylor</p>
@@ -111,8 +109,8 @@
                     </div>
                     <p class="role">Carleton College | Northfield, MN</p>
                     <ul>
-                        <li>Help students design and build everything from simple vinyl stickers to custom micro-robotics.</li>
-                        <li>Train users on 3D printers, laser cutters, and hand tools while keeping equipment calibrated and running smoothly.</li>
+                        <li>Helped students and faculty with projects ranging from soldering circuits to building costumes, recommending the right tools and build approaches.</li>
+                        <li>Designed and fabricated custom parts for professors' courses and research using 3D printing and laser cutting.</li>
                     </ul>
                 </div>
 
@@ -123,8 +121,8 @@
                     </div>
                     <p class="role">Carleton College | Northfield, MN</p>
                     <ul>
-                        <li>Guide students through physics lab experiments, troubleshooting faulty sensor hookups, misaligned optical setups, and calculation errors.</li>
-                        <li>Walk students through underlying physical principles to help them build intuition for independent lab work.</li>
+                        <li>Led weekly physics lab sections, helping students set up experiments, collect data, and analyze results.</li>
+                        <li>Explained the physics behind each lab and fixed equipment issues on the spot, so students could keep working on their own.</li>
                     </ul>
                 </div>
 
@@ -135,8 +133,8 @@
                     </div>
                     <p class="role">Fuzhou Changhui Light Steel Structure Co. | Fuzhou, China</p>
                     <ul>
-                        <li>Translated 2D structural schematics into detailed 3D CAD models to spot spatial conflicts early and improve design clarity.</li>
-                        <li>Worked alongside structural engineers to confirm specs met regional safety and load standards.</li>
+                        <li>Converted 2D building schematics into 3D models using CAD software, improving visualization and structural accuracy.</li>
+                        <li>Collaborated with engineers and designers to ensure compliance with project specifications and safety standards.</li>
                     </ul>
                 </div>
 
@@ -147,7 +145,7 @@
                     </div>
                     <p class="role">Office of the State Superintendent of Education | Washington, DC</p>
                     <ul>
-                        <li>Analyzed district-wide attendance datasets to trace patterns in chronic absenteeism and presented findings in public stakeholder reports.</li>
+                        <li>Researched the effects of chronic absenteeism and truancy within DC schools, culminating in a presentation to the public.</li>
                     </ul>
                 </div>
 
@@ -158,7 +156,7 @@
                     </div>
                     <p class="role">Luna Hall DC | Washington, DC</p>
                     <ul>
-                        <li>Managed high-volume order rushes, crafted specialty beverages, and handled point-of-sale customer service in a fast-paced environment.</li>
+                        <li>Served as cashier and prepared specialty boba beverages in a fast-paced customer service environment.</li>
                     </ul>
                 </div>
             </section>
@@ -168,8 +166,19 @@
                 <div class="card reveal">
                     <h3 class="cert-heading">Certifications</h3>
                     <ul class="cert-list">
-                        <li><strong>Google:</strong> Cybersecurity | Advanced Data Analytics | IT Automation with Python</li>
-                        <li><strong>Georgetown University:</strong> Cybersecurity: Protecting Our Digital Future</li>
+                        <li><strong>Google</strong>
+                            <ul class="cert-courses">
+                                <li><a href="https://coursera.org/verify/ZH374KI61D6S" target="_blank" rel="noopener">Foundations of Cybersecurity</a></li>
+                                <li><a href="https://coursera.org/verify/M94RWI3KKNZ3" target="_blank" rel="noopener">Play It Safe: Manage Security Risks</a></li>
+                                <li><a href="https://coursera.org/verify/61S5BUCJQQXH" target="_blank" rel="noopener">Connect and Protect: Networks and Network Security</a></li>
+                                <li><a href="https://coursera.org/verify/D5TD3BSTHMAB" target="_blank" rel="noopener">Tools of the Trade: Linux and SQL</a></li>
+                                <li><a href="https://coursera.org/verify/8RUY5WUSXIAS" target="_blank" rel="noopener">Assets, Threats, and Vulnerabilities</a></li>
+                                <li><a href="https://coursera.org/verify/K536QNPFKDQP" target="_blank" rel="noopener">Sound the Alarm: Detection and Response</a></li>
+                                <li><a href="https://coursera.org/verify/KQXHEVTVJ33E" target="_blank" rel="noopener">Automate Cybersecurity Tasks with Python</a></li>
+                                <li><a href="https://coursera.org/verify/8KF59PW1B4ZP" target="_blank" rel="noopener">Put It to Work: Prepare for Cybersecurity Jobs</a></li>
+                            </ul>
+                        </li>
+                        <li><strong>Georgetown School of Continuing Studies:</strong> Cybersecurity: Protecting Our Digital Future</li>
                     </ul>
                 </div>
                 <div class="card reveal">
@@ -177,12 +186,19 @@
                     <div class="tech-stack">
                         <span class="tag-tech">Python</span>
                         <span class="tag-tech">C / C++</span>
+                        <span class="tag-tech">Java</span>
                         <span class="tag-tech">Kotlin</span>
                         <span class="tag-tech">Scheme</span>
+                        <span class="tag-tech">SQL</span>
+                        <span class="tag-tech">HTML / CSS</span>
                         <span class="tag-tech">Git</span>
                         <span class="tag-tech">Docker</span>
-                        <span class="tag-tech">Autodesk Fusion 360</span>
+                        <span class="tag-tech">Linux</span>
                         <span class="tag-tech">Arduino</span>
+                        <span class="tag-tech">Fusion 360</span>
+                        <span class="tag-tech">Tableau</span>
+                        <span class="tag-tech">Excel</span>
+                        <span class="tag-tech">VS Code</span>
                     </div>
                 </div>
             </section>
@@ -199,9 +215,18 @@
                 </div>
                 
                 <div class="project-grid">
+                    <div class="project-card reveal" data-category="hardware">
+                        <h3>AR Glasses (in progress)</h3>
+                        <p>I'm building my own pair of AR glasses. Right now I'm working on the display, looking for a micro projector small enough to fit on the frame.</p>
+                        <div class="tech-stack">
+                            <span class="tag-tech">Optics</span>
+                            <span class="tag-tech">Hardware</span>
+                        </div>
+                    </div>
+
                     <div class="project-card reveal" data-category="software">
                         <h3>Scheme Interpreter</h3>
-                        <p>A recursive parser and environment-model evaluator in C. Written ground-up to understand dynamic typing, scoping rules, and memory management.</p>
+                        <p>A Scheme interpreter written in C. I wrote the parser and evaluator from scratch to see how scoping, dynamic typing, and memory management work inside a real language.</p>
                         <div class="tech-stack">
                             <span class="tag-tech">C</span>
                             <span class="tag-tech">Systems</span>
@@ -210,7 +235,7 @@
 
                     <div class="project-card reveal" data-category="software">
                         <h3>Chaotic Oscillator Simulation</h3>
-                        <p>Simulated Asymmetric Coupled Duffing Oscillators in Python. Applied vectorized NumPy calculations to generate Poincaré sections and evaluate Permutation Entropy.</p>
+                        <p>A Python simulation of two asymmetrically coupled Duffing oscillators. I used NumPy to make Poincaré sections and measure permutation entropy to see how chaotic the motion gets.</p>
                         <div class="tech-stack">
                             <span class="tag-tech">Python</span>
                             <span class="tag-tech">NumPy</span>
@@ -218,8 +243,8 @@
                     </div>
 
                     <div class="project-card reveal" data-category="hardware">
-                        <h3>Custom PLA Granulator</h3>
-                        <p>Designed custom steel shredding blades in Fusion 360 and built an Arduino motor controller with stall detection to recycle 3D printing waste.</p>
+                        <h3>Plastic Shredder</h3>
+                        <p>A shredder that turns failed 3D prints into small pieces so the plastic can be reused. I designed the steel blades in Fusion 360 and built an Arduino motor controller that detects when the motor stalls.</p>
                         <div class="tech-stack">
                             <span class="tag-tech">Fusion 360</span>
                             <span class="tag-tech">Arduino</span>
@@ -329,7 +354,9 @@
         /* Clickable Tag Filtering Shortcut */
         document.querySelectorAll('.clickable-tag').forEach(tag => {
             tag.addEventListener('click', () => {
-                showTab('projects', true);
+                showTab(tag.dataset.goto, true);
+                const btn = tag.dataset.filter && document.querySelector('.filter-btn[data-filter="' + tag.dataset.filter + '"]');
+                if (btn) btn.click();
             });
         });
 
