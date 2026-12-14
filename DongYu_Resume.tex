@@ -1,0 +1,176 @@
+%-------------------------
+% Resume in LaTeX (Jake's Resume template layout)
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape DongYu Weng} \\ \vspace{1pt}
+    \small 202-509-5223 $|$ \href{mailto:wengd@carleton.edu}{\underline{wengd@carleton.edu}} $|$
+    \href{https://dongyuweng.com}{\underline{dongyuweng.com}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Carleton College}{Northfield, MN}
+      {Bachelor of Arts in Physics and Computer Science, GPA: 3.67}{Expected June 2028}
+  \resumeSubHeadingListEnd
+
+%-----------RESEARCH-----------
+\section{Research}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Integrated Optofluidic Devices}{Sep. 2026 -- Present}
+      {Carleton College (Prof. Martha-Elizabeth Baylor)}{Northfield, MN}
+      \resumeItemListStart
+        \resumeItem{Build the measurement apparatus end to end, from collimating and aligning the laser beam to assembling the optics, to measure refractive index, optical loss, index change, and stiffness of photopolymers}
+        \resumeItem{Choose components for the setup and work directly with Thorlabs on which parts to buy}
+        \resumeItem{Test parts against our standards, such as measuring laser diode output power versus current and voltage}
+        \resumeItem{Compare resin formulations to build a materials table, e.g.\ rubbery for wearables, glassy for harsh environments}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Optics Education Research}{Jan. 2026 -- June 2026}
+      {Carleton College (Prof. Martha-Elizabeth Baylor)}{Northfield, MN}
+      \resumeItemListStart
+        \resumeItem{Designed low-cost, portable optics demos teaching lenses and refraction to young students and underrepresented communities in the Northfield, MN area}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Makerspace Manager}{Sep. 2024 -- Present}
+      {Carleton College}{Northfield, MN}
+      \resumeItemListStart
+        \resumeItem{Help students and faculty with projects from soldering to costume building, recommending tools and methods}
+        \resumeItem{Design and fabricate custom parts for professors' courses and research using 3D printing and laser cutting}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Physics Lab Assistant}{Sep. 2026 -- Present}
+      {Carleton College}{Northfield, MN}
+      \resumeItemListStart
+        \resumeItem{Lead weekly physics lab sections, helping students set up experiments, collect data, and analyze results}
+        \resumeItem{Explain the physics behind each lab and fix equipment issues on the spot so students can keep working}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Engineering Design Associate}{May 2025 -- Aug. 2026}
+      {Fuzhou Changhui Light Steel Structure Building Company}{Fuzhou, China (Remote from Sep. 2025)}
+      \resumeItemListStart
+        \resumeItem{Converted 2D building schematics into 3D CAD models, working with engineers and designers to meet project specifications and safety standards}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Data Analysis Intern}{Mar. 2024 -- June 2024}
+      {Office of the State Superintendent of Education}{Washington, DC}
+      \resumeItemListStart
+        \resumeItem{Analyzed DC school absenteeism and truancy data in Tableau and Excel and presented findings to the public}
+      \resumeItemListEnd
+
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{AR Glasses (in progress)}{: Designing the display and sourcing a micro projector small enough to mount on the frame} \\
+     \textbf{Plastic Shredder} (\emph{Fusion 360, Arduino}){: Designed steel blades and a stall-detecting motor controller} \\
+     \textbf{Chaotic Oscillator Simulation} (\emph{Python, NumPy}){: Quantified chaos in coupled Duffing oscillators} \\
+     \textbf{Scheme Interpreter} (\emph{C}){: Wrote the parser and evaluator from scratch, including scoping and memory management}
+    }}
+ \end{itemize}
+
+%-----------TECHNICAL SKILLS AND CERTIFICATIONS-----------
+\section{Technical Skills and Certifications}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Lab}{: Laser alignment, laser beam collimation, 3D printing, laser cutting, soldering} \\
+     \textbf{Languages}{: Python, C/C++, Java, Kotlin, Scheme, SQL, HTML/CSS} \\
+     \textbf{Tools}{: Git, Docker, Linux, Arduino, Fusion 360, Tableau, Excel, VS Code} \\
+     \textbf{Certifications}{: Google Cybersecurity Certificate; Georgetown, Cybersecurity: Protecting Our Digital Future}
+    }}
+ \end{itemize}
+
+\end{document}
